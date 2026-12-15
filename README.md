@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <strong>rigg 2.4</strong> is here: on macOS too, rigg keeps its per-user files in the same XDG
-  layout as every MKLab tool (<code>~/.cache/rigg</code>), built on ailloy 3.0.<br>
+  <strong>rigg 2.5</strong> is here: <code>rigg ai config</code> asks plain questions, one line at a
+  time, instead of opening a full-screen dashboard. Built on Ailloy 5.0.<br>
   <a href="CHANGELOG.md"><strong>What's new</strong></a>
 </p>
 
