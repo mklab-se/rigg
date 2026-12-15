@@ -63,7 +63,7 @@ cargo audit bin ./rigg
 
 ## cargo install
 
-Compile from source via crates.io (requires Rust 1.88+):
+Compile from source via crates.io (requires Rust 1.89+):
 
 ```bash
 cargo install rigg
@@ -83,7 +83,7 @@ cd rigg
 cargo build --release
 ```
 
-The binary is at `target/release/rigg`. Requires Rust 1.88 or later. See the Windows NASM/CMake note
+The binary is at `target/release/rigg`. Requires Rust 1.89 or later. See the Windows NASM/CMake note
 above: it applies here too.
 
 ## cargo binstall
